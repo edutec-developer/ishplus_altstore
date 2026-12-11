@@ -1,0 +1,52 @@
+{
+  "name": "iSH+ (staging)",
+  "subtitle": "iSH+ 公式配信（ステージング）",
+  "description": "iSH+ の公式 AltStore PAL ソース",
+  "iconURL": "https://edutec-developer.github.io/ishplus_altstore/assets/icon.png",
+  "headerURL": "https://edutec-developer.github.io/ishplus_altstore/assets/header.png",
+  "tintColor": "#000000",
+  "featuredApps": [
+    "jp.co.rbtech.ishplus"
+  ],
+  "apps": [
+    {
+      "name": "iSH+",
+      "bundleIdentifier": "jp.co.rbtech.ishplus",
+      "marketplaceID": "6760437729",
+      "developerName": "REPLACE（会社名）",
+      "subtitle": "REPLACE",
+      "localizedDescription": "REPLACE（App Store Connect の説明文と揃える）",
+      "iconURL": "https://edutec-developer.github.io/ishplus_altstore/assets/app-icon.png",
+      "tintColor": "#000000",
+      "category": "lifestyle",
+      "screenshots": {
+        "iphone": [
+          "https://edutec-developer.github.io/ishplus_altstore/assets/screenshot-1.png"
+        ]
+      },
+      "versions": [
+        {
+          "version": "1.0.0",
+          "buildVersion": "21",
+          "date": "2026-12-11T00:00:00+09:00",
+          "localizedDescription": "初回リリース",
+          "downloadURL": "https://example.invalid/REPLACE/manifest.json",
+          "size": 0,
+          "minOSVersion": "26.2"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [
+          "aps-environment",
+          "com.apple.developer.applesignin"
+        ],
+        "privacy": {
+          "NSBluetoothAlwaysUsageDescription": "iSH+ 対応デバイスと接続し、デバイスの設定や使用状況を同期するために Bluetooth を使用します",
+          "NSCameraUsageDescription": "デバイスのMACアドレスをカメラで読み取るために使用します",
+          "NSPhotoLibraryUsageDescription": "プロフィール画像を設定するために写真ライブラリにアクセスします"
+        }
+      }
+    }
+  ],
+  "news": []
+}
