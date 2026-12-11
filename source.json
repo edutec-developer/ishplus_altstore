@@ -1,10 +1,9 @@
 {
   "name": "iSH+",
-  "subtitle": "iSH+ 公式配信",
+  "subtitle": "iSH+ 公式",
   "description": "iSH+ の公式 AltStore PAL ソース",
   "iconURL": "https://edutec-developer.github.io/ishplus_altstore/assets/icon.png",
-  "headerURL": "https://edutec-developer.github.io/ishplus_altstore/assets/header.png",
-  "tintColor": "#000000",
+  "tintColor": "#4A3FF0",
   "featuredApps": [
     "jp.co.rbtech.ishplus"
   ],
@@ -13,15 +12,39 @@
       "name": "iSH+",
       "bundleIdentifier": "jp.co.rbtech.ishplus",
       "marketplaceID": "6760437729",
-      "developerName": "REPLACE（会社名）",
-      "subtitle": "REPLACE",
-      "localizedDescription": "REPLACE（App Store Connect の説明文と揃える）",
+      "developerName": "ish+",
+      "subtitle": "iSH+スマートデバイスと連携し、日々の使用状況をスマートに記録・管理できるアプリです。",
+      "localizedDescription": "iSH+は、専用スマートデバイスと連携して日々の使用状況を記録・確認できるアプリです。\n\nBluetooth接続により、デバイスの使用回数や履歴をアプリ内で確認でき、毎日の利用状況をわかりやすく管理できます。\n\nまた、使用状況に応じた記録の表示や、アプリ内のキャラクター要素などにより、楽しみながら継続的に利用できる設計になっています。\n\n主な機能：\n・iSH+デバイスとのBluetooth連携\n・使用回数、使用履歴の確認\n・日々の利用状況の記録\n・アプリ内キャラクターによる継続サポート\n・お知らせ、各種案内の確認\n\niSH+は、日常の使用状況を手軽に見える化し、より便利に管理するための専用アプリです。",
       "iconURL": "https://edutec-developer.github.io/ishplus_altstore/assets/app-icon.png",
-      "tintColor": "#000000",
+      "tintColor": "#4A3FF0",
       "category": "lifestyle",
       "screenshots": {
         "iphone": [
-          "https://edutec-developer.github.io/ishplus_altstore/assets/screenshot-1.png"
+          {
+            "imageURL": "https://edutec-developer.github.io/ishplus_altstore/assets/screenshot-1.png",
+            "width": 1080,
+            "height": 1920
+          },
+          {
+            "imageURL": "https://edutec-developer.github.io/ishplus_altstore/assets/screenshot-2.png",
+            "width": 1080,
+            "height": 1920
+          },
+          {
+            "imageURL": "https://edutec-developer.github.io/ishplus_altstore/assets/screenshot-3.png",
+            "width": 1080,
+            "height": 1920
+          },
+          {
+            "imageURL": "https://edutec-developer.github.io/ishplus_altstore/assets/screenshot-4.png",
+            "width": 1080,
+            "height": 1920
+          },
+          {
+            "imageURL": "https://edutec-developer.github.io/ishplus_altstore/assets/screenshot-5.png",
+            "width": 1080,
+            "height": 1920
+          }
         ]
       },
       "versions": [
