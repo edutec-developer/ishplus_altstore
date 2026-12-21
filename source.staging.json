@@ -51,11 +51,21 @@
         {
           "version": "1.0.0",
           "buildVersion": "21",
-          "date": "2026-12-11T00:00:00+09:00",
+          "date": "2026-12-21T04:16:47+00:00",
           "localizedDescription": "初回リリース",
-          "downloadURL": "https://example.invalid/REPLACE/manifest.json",
-          "size": 0,
-          "minOSVersion": "26.2"
+          "downloadURL": "https://github.com/edutec-developer/ishplus_altstore/releases/download/v1.0.0-b21/manifest.json",
+          "size": 178094683,
+          "minOSVersion": "26.2",
+          "assetURLs": {
+            "manifest": "https://github.com/edutec-developer/ishplus_altstore/releases/download/v1.0.0-b21/manifest.json",
+            "signature": "https://github.com/edutec-developer/ishplus_altstore/releases/download/v1.0.0-b21/signature",
+            "4767abb0-ed67-3ad7-a372-8ca07e1624ed": "https://github.com/edutec-developer/ishplus_altstore/releases/download/v1.0.0-b21/4767abb0-ed67-3ad7-a372-8ca07e1624ed.ipa",
+            "82c2cad8-8e4a-3770-ac1e-9788a7a7cbed": "https://github.com/edutec-developer/ishplus_altstore/releases/download/v1.0.0-b21/82c2cad8-8e4a-3770-ac1e-9788a7a7cbed.ipa",
+            "acc12200-9c3c-3c2f-ab90-95d87b301206": "https://github.com/edutec-developer/ishplus_altstore/releases/download/v1.0.0-b21/acc12200-9c3c-3c2f-ab90-95d87b301206.ipa",
+            "b29cbb16-030b-3034-9663-e7f20355d912": "https://github.com/edutec-developer/ishplus_altstore/releases/download/v1.0.0-b21/b29cbb16-030b-3034-9663-e7f20355d912.ipa",
+            "c7f9e9a5-e266-3f2e-b9ea-f0cd75f46fc5": "https://github.com/edutec-developer/ishplus_altstore/releases/download/v1.0.0-b21/c7f9e9a5-e266-3f2e-b9ea-f0cd75f46fc5.ipa",
+            "d395b5ec-9294-3421-a73d-16562b1dd6e0": "https://github.com/edutec-developer/ishplus_altstore/releases/download/v1.0.0-b21/d395b5ec-9294-3421-a73d-16562b1dd6e0.ipa"
+          }
         }
       ],
       "appPermissions": {
