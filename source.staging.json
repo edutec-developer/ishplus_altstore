@@ -1,7 +1,7 @@
 {
   "name": "iSH+ (staging)",
   "subtitle": "iSH+ 公式（ステージング）",
-  "description": "iSH+ の公式 AltStore PAL ソース",
+  "description": "R&B Tech が提供する iSH+ の公式配信元です。\niSH+ は専用スマートデバイスと連携し、日々の使用状況を記録・管理するアプリです。\n\niSH+ デバイスのご購入やその他お問い合わせは下記からご確認いただけます。\nhttps://ishplus.jp/",
   "iconURL": "https://edutec-developer.github.io/ishplus_altstore/assets/icon.png",
   "tintColor": "#4A3FF0",
   "featuredApps": [
@@ -81,5 +81,6 @@
       }
     }
   ],
-  "news": []
+  "news": [],
+  "website": "https://ishplus.jp/"
 }
